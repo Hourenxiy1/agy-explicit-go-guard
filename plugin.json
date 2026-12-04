@@ -1,0 +1,6 @@
+{
+  "name": "explicit-go-guard",
+  "displayName": "Explicit Go-Ahead Execution Guard",
+  "description": "Global rules and lifecycle hooks that keep the agent in planning/discussion mode until the user issues an explicit go-ahead command.",
+  "version": "1.0.0"
+}

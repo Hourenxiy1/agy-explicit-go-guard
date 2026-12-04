@@ -1,0 +1,35 @@
+{
+  "explicit-go-guard": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/explicit-go-guard.mjs",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|replace_file_content|multi_replace_file_content|write_to_file|.*apply_edits|run_command|call_mcp_tool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/explicit-go-guard.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file|replace_file_content|multi_replace_file_content|write_to_file|.*apply_edits|run_command|call_mcp_tool",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/explicit-go-guard.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
